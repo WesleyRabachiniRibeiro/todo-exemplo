@@ -1,0 +1,17 @@
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-pink);
+  text-align: center;
+  margin: 0 0 32px;
+  width: 100%;
+  max-width: 540px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 540px;
+  gap: 12px;
+}

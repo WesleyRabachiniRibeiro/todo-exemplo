@@ -1,0 +1,85 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  background: var(--color-white);
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: var(--color-pink);
+  flex-shrink: 0;
+}
+
+.text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--color-black);
+}
+
+.textDone {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.editInput {
+  flex: 1;
+  padding: 6px 10px;
+  border: 2px solid var(--color-pink);
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  color: var(--color-black);
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.btnEdit,
+.btnSave,
+.btnDelete {
+  padding: 5px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btnEdit {
+  background: var(--color-black);
+  color: var(--color-white);
+}
+
+.btnEdit:hover {
+  background: #111111;
+}
+
+.btnSave {
+  background: var(--color-pink);
+  color: var(--color-white);
+}
+
+.btnSave:hover {
+  background: #c9002f;
+}
+
+.btnDelete {
+  background: var(--color-white);
+  color: var(--color-pink);
+  border: 1.5px solid var(--color-pink);
+}
+
+.btnDelete:hover {
+  background: var(--color-pink);
+  color: var(--color-white);
+}
